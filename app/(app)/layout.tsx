@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { requireUser } from "@/lib/auth";
 import { SideNav } from "@/components/SideNav";
 import { LogoutButton } from "@/components/LogoutButton";
